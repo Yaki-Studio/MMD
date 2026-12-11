@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>MMD</AssemblyName>
+    <RootNamespace>MMD</RootNamespace>
+    <Version>3.0.0</Version>
+    <Product>MMD - Multi Monitor Dimming</Product>
+    <Description>Modern, lightweight multi-monitor dimming utility with true click-through overlays.</Description>
+    <ApplicationIcon>Assets\mmd.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\mmd.ico" />
+  </ItemGroup>
+
+</Project>

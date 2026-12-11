@@ -1,0 +1,18 @@
+<Window x:Class="MMD.Views.DimOverlayWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        Topmost="True"
+        Focusable="False"
+        IsHitTestVisible="False"
+        ShowActivated="False"
+        ResizeMode="NoResize"
+        Title="MMD Overlay">
+    <Grid x:Name="DimRoot" Opacity="0" IsHitTestVisible="False">
+        <Border x:Name="BlackLayer" Background="#000000" Opacity="0.5" IsHitTestVisible="False" />
+        <Border x:Name="WarmLayer" Background="#FF7A18" Opacity="0" IsHitTestVisible="False" />
+    </Grid>
+</Window>
